@@ -1,0 +1,14 @@
+pandas
+langchain==0.1.16
+langchain-community
+langchain-core==0.1.42
+langchain-openai
+langchain-groq==0.1.2
+langchainhub
+duckduckgo-search
+requests
+tavily-python
+python-dotenv
+langsmith>=0.1.17,<0.2.0
+
+
