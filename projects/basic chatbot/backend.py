@@ -5,7 +5,7 @@ from typing import TypedDict, Annotated
 
 from langgraph.graph import StateGraph,START,END
 from langgraph.graph.message import add_messages
-from langchain_core.messages import BaseMessage
+from langchain_core.messages import BaseMessage, HumanMessage
 from langgraph.checkpoint.memory import InMemorySaver
 
 
@@ -42,3 +42,4 @@ graph.add_edge(START,"chat_model")
 graph.add_edge("chat_model",END)
 
 workflow=graph.compile(checkpointer=checkpointer)
+
