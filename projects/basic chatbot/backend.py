@@ -28,7 +28,7 @@ class ChatState(TypedDict):
 # the function of the node
 def chat_model(state:ChatState):
     message=state["messages"]
-    output=llm.invoke(message).content
+    output=llm.invoke(message)
     return {"messages":[output]}
 
 

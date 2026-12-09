@@ -19,16 +19,8 @@ if user_input:
     with st.chat_message("user"):
         st.text(user_input)
 
-
-
+    response=workflow.invoke({"messages":[HumanMessage(content=user_input)]}, config=config)
+    st.session_state["message_history"].append({"role":"AI","content":response["messages"][-1].content})
 
     with st.chat_message("AI"):
-            ai_message=st.write_stream(
-                message_chunk.content for message_chunk,metadata in workflow.stream(
-                    {"messages": [HumanMessage(content=user_input)]},
-                    config=config,
-                    stream_mode="messages",
-                )
-            )
-
-    st.session_state["message_history"].append({"role":"AI","content":ai_message})
+            st.text(response["messages"][-1].content)
