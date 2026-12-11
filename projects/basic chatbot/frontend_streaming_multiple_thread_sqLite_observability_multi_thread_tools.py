@@ -25,7 +25,7 @@ def load_thread_convo(thread_id):
 
 
 
-
+######################## streaming only the ai message ########################
 def stream_final_answer(user_input):
     for message_chunk, metadata in workflow.stream(
         {"messages": [HumanMessage(content=user_input)]},
