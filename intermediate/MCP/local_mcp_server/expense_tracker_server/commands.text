@@ -1,0 +1,19 @@
+1) to open the inspector :  uv run fastmcp dev inspector [file name]
+2) to run the server : uv run fastmcp run [file name]
+
+3) add claude config :
+{
+  "mcpServers": {
+    "ExpenseTracker": {
+      "command": "[uv directory : where.exe uv ]",
+      "args": [
+        "--directory",
+        "D:\\Ai-Engineering\\mcp\\expense_tracker_server",
+        "run",
+        "fastmcp",
+        "run",
+        "main.py"
+      ]
+    }
+  }
+}

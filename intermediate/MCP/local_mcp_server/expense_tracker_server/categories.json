@@ -1,0 +1,35 @@
+{
+    "food":[
+        "lunch",
+        "dinner",
+        "breakfast",
+        "snacks",
+        "groceries",
+        "others"
+    ],
+    "education":[
+        "semester_fee",
+        "books",
+        "notebooks",
+        "stationaries",
+        "course fee",
+        "others"
+    ],
+    "utilities":[
+        "electricity_bill",
+        "housing_rent",
+        "maid_bill",
+        "parking_rent",
+        "wifi_bill",
+        "mobile_bill",
+        "others"
+    ],
+    "transport":[
+        "bus",
+        "car",
+        "bike",
+        "cycle",
+        "plane",
+        "others"
+    ]   
+}
